@@ -12,6 +12,14 @@
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
+// THE STILL GARDEN hand-in (VM62, 18 Dec 2026): freeze-as-statue stealth.
+// Move and the twelve named wardens remember you; freeze and they forget.
+// Bank $180 safe or carry $360 out — one remembered face loses the lot.
+// 240 gardens, 720 medals, bot-verified 240/240 unseen (tools/verify.mjs).
+const ENTRY_TITLE = 'THE STILL GARDEN';
+const ENTRY_RULE = 'move = remembered, freeze = forgotten';
+console.log(`${ENTRY_TITLE}: ${ENTRY_RULE}`);
+
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
 import { join } from 'node:path';
